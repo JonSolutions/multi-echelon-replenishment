@@ -1,0 +1,164 @@
+{
+  "scenario_id": "adaptive_108",
+  "experiment_mode": true,
+  "horizon": 2,
+  "stores": 1,
+  "store_leads": [
+    1
+  ],
+  "warehouse_capacity": 1,
+  "init_wh_lots": [
+    {
+      "expires": 4,
+      "qty": 1
+    }
+  ],
+  "init_store_lots": [
+    [
+      {
+        "expires": 5,
+        "qty": 2
+      }
+    ]
+  ],
+  "init_pipeline": [],
+  "history": [
+    {
+      "available": [
+        1
+      ],
+      "sales": [
+        1
+      ],
+      "alarm": 1
+    },
+    {
+      "available": [
+        1
+      ],
+      "sales": [
+        0
+      ],
+      "alarm": 0
+    }
+  ],
+  "scenarios": [
+    {
+      "weight": 1,
+      "past_demand": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "past_alarm": [
+        1,
+        0
+      ],
+      "demand": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "alarm": [
+        1,
+        0
+      ]
+    },
+    {
+      "weight": 1,
+      "past_demand": [
+        [
+          5
+        ],
+        [
+          0
+        ]
+      ],
+      "past_alarm": [
+        1,
+        0
+      ],
+      "demand": [
+        [
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      "alarm": [
+        1,
+        1
+      ]
+    },
+    {
+      "weight": 1,
+      "past_demand": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "past_alarm": [
+        1,
+        0
+      ],
+      "demand": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "alarm": [
+        1,
+        1
+      ]
+    },
+    {
+      "weight": 2,
+      "past_demand": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "past_alarm": [
+        1,
+        0
+      ],
+      "demand": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "alarm": [
+        1,
+        0
+      ]
+    }
+  ],
+  "lost_cost": [
+    4
+  ],
+  "ship_cost": [
+    2
+  ],
+  "holding_cost": 2,
+  "waste_cost": 1,
+  "risk_weight": 0
+}

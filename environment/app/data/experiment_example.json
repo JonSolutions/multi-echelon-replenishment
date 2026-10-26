@@ -1,0 +1,150 @@
+{
+  "scenario_id": "policy_example",
+  "experiment_mode": true,
+  "horizon": 3,
+  "stores": 2,
+  "store_leads": [
+    1,
+    2
+  ],
+  "warehouse_capacity": 2,
+  "init_wh_lots": [
+    {
+      "expires": 3,
+      "qty": 2
+    },
+    {
+      "expires": 5,
+      "qty": 1
+    }
+  ],
+  "init_store_lots": [
+    [
+      {
+        "expires": 2,
+        "qty": 1
+      }
+    ],
+    []
+  ],
+  "init_pipeline": [],
+  "history": [
+    {
+      "available": [
+        1,
+        1
+      ],
+      "sales": [
+        1,
+        0
+      ],
+      "alarm": 0
+    }
+  ],
+  "scenarios": [
+    {
+      "weight": 2,
+      "past_demand": [
+        [
+          1,
+          0
+        ]
+      ],
+      "past_alarm": [
+        0
+      ],
+      "demand": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "alarm": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "weight": 2,
+      "past_demand": [
+        [
+          4,
+          0
+        ]
+      ],
+      "past_alarm": [
+        0
+      ],
+      "demand": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "alarm": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "weight": 1,
+      "past_demand": [
+        [
+          2,
+          0
+        ]
+      ],
+      "past_alarm": [
+        0
+      ],
+      "demand": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "alarm": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "lost_cost": [
+    4,
+    7
+  ],
+  "ship_cost": [
+    1,
+    1
+  ],
+  "holding_cost": 1,
+  "waste_cost": 2,
+  "risk_weight": 2
+}

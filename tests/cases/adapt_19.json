@@ -1,0 +1,244 @@
+{
+  "scenario_id": "adaptive_heavy_130",
+  "experiment_mode": true,
+  "horizon": 5,
+  "stores": 3,
+  "store_leads": [
+    2,
+    1,
+    1
+  ],
+  "warehouse_capacity": 3,
+  "init_wh_lots": [
+    {
+      "expires": 5,
+      "qty": 1
+    },
+    {
+      "expires": 6,
+      "qty": 2
+    },
+    {
+      "expires": 3,
+      "qty": 1
+    }
+  ],
+  "init_store_lots": [
+    [
+      {
+        "expires": 5,
+        "qty": 2
+      }
+    ],
+    [
+      {
+        "expires": 4,
+        "qty": 1
+      }
+    ],
+    []
+  ],
+  "init_pipeline": [],
+  "history": [
+    {
+      "available": [
+        2,
+        1,
+        1
+      ],
+      "sales": [
+        0,
+        1,
+        0
+      ],
+      "alarm": 1
+    },
+    {
+      "available": [
+        2,
+        1,
+        1
+      ],
+      "sales": [
+        1,
+        1,
+        1
+      ],
+      "alarm": 0
+    }
+  ],
+  "scenarios": [
+    {
+      "weight": 3,
+      "past_demand": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          4,
+          1
+        ]
+      ],
+      "past_alarm": [
+        1,
+        0
+      ],
+      "demand": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          3,
+          0,
+          2
+        ]
+      ],
+      "alarm": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "weight": 4,
+      "past_demand": [
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ]
+      ],
+      "past_alarm": [
+        1,
+        0
+      ],
+      "demand": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "alarm": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "weight": 3,
+      "past_demand": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          4,
+          2
+        ]
+      ],
+      "past_alarm": [
+        0,
+        0
+      ],
+      "demand": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          3
+        ]
+      ],
+      "alarm": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "lost_cost": [
+    6,
+    4,
+    5
+  ],
+  "ship_cost": [
+    1,
+    1,
+    1
+  ],
+  "holding_cost": 1,
+  "waste_cost": 1,
+  "risk_weight": 2
+}

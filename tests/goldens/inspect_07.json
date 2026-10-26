@@ -1,0 +1,173 @@
+{
+  "objective": [
+    112,
+    5
+  ],
+  "policy": {
+    "readings": [
+      {
+        "branches": [
+          {
+            "alarm": 0,
+            "node": {
+              "readings": [
+                {
+                  "branches": [
+                    {
+                      "alarm": 0,
+                      "node": {
+                        "readings": [
+                          {
+                            "branches": [
+                              {
+                                "alarm": 0,
+                                "node": {
+                                  "end": true
+                                },
+                                "sales": [
+                                  2,
+                                  1
+                                ]
+                              }
+                            ],
+                            "dispatch": [
+                              [
+                                0,
+                                4,
+                                1
+                              ]
+                            ],
+                            "protect": [],
+                            "stock": null
+                          }
+                        ],
+                        "scan": -1
+                      },
+                      "sales": [
+                        0,
+                        0
+                      ]
+                    }
+                  ],
+                  "dispatch": [
+                    [
+                      0,
+                      5,
+                      1
+                    ]
+                  ],
+                  "protect": [],
+                  "stock": null
+                }
+              ],
+              "scan": -1
+            },
+            "sales": [
+              0,
+              0
+            ]
+          }
+        ],
+        "dispatch": [
+          [
+            1,
+            5,
+            1
+          ]
+        ],
+        "protect": [],
+        "stock": 0
+      },
+      {
+        "branches": [
+          {
+            "alarm": 0,
+            "node": {
+              "readings": [
+                {
+                  "branches": [
+                    {
+                      "alarm": 0,
+                      "node": {
+                        "readings": [
+                          {
+                            "branches": [
+                              {
+                                "alarm": 0,
+                                "node": {
+                                  "end": true
+                                },
+                                "sales": [
+                                  2,
+                                  0
+                                ]
+                              }
+                            ],
+                            "dispatch": [
+                              [
+                                0,
+                                4,
+                                1
+                              ]
+                            ],
+                            "protect": [],
+                            "stock": null
+                          }
+                        ],
+                        "scan": -1
+                      },
+                      "sales": [
+                        0,
+                        0
+                      ]
+                    }
+                  ],
+                  "dispatch": [
+                    [
+                      0,
+                      5,
+                      1
+                    ]
+                  ],
+                  "protect": [],
+                  "stock": null
+                }
+              ],
+              "scan": -1
+            },
+            "sales": [
+              0,
+              0
+            ]
+          }
+        ],
+        "dispatch": [
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "protect": [],
+        "stock": 1
+      }
+    ],
+    "scan": 0
+  },
+  "posterior": {
+    "denominator": 5,
+    "indices": [
+      0,
+      1
+    ],
+    "weights": [
+      3,
+      2
+    ]
+  },
+  "scenario_costs": [
+    7,
+    13
+  ],
+  "scenario_id": "inspect_07"
+}

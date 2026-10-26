@@ -1,0 +1,192 @@
+{
+  "scenario_id": "adaptive_103",
+  "posterior": {
+    "indices": [
+      0,
+      1,
+      2
+    ],
+    "weights": [
+      2,
+      1,
+      1
+    ],
+    "denominator": 4
+  },
+  "objective": [
+    135,
+    4
+  ],
+  "scenario_costs": [
+    13,
+    49,
+    60
+  ],
+  "policy": {
+    "dispatch": [
+      [
+        1,
+        7,
+        1
+      ]
+    ],
+    "branches": [
+      {
+        "sales": [
+          1,
+          0
+        ],
+        "alarm": 0,
+        "node": {
+          "dispatch": [],
+          "branches": [
+            {
+              "sales": [
+                0,
+                3
+              ],
+              "alarm": 1,
+              "node": {
+                "dispatch": [
+                  [
+                    1,
+                    4,
+                    1
+                  ]
+                ],
+                "branches": [
+                  {
+                    "sales": [
+                      0,
+                      0
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            0,
+                            1
+                          ],
+                          "alarm": 0,
+                          "node": {
+                            "end": true
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "sales": [
+          1,
+          1
+        ],
+        "alarm": 0,
+        "node": {
+          "dispatch": [
+            [
+              0,
+              4,
+              1
+            ]
+          ],
+          "branches": [
+            {
+              "sales": [
+                0,
+                0
+              ],
+              "alarm": 1,
+              "node": {
+                "dispatch": [],
+                "branches": [
+                  {
+                    "sales": [
+                      1,
+                      0
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            0,
+                            2
+                          ],
+                          "alarm": 0,
+                          "node": {
+                            "end": true
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "sales": [
+          1,
+          2
+        ],
+        "alarm": 0,
+        "node": {
+          "dispatch": [
+            [
+              1,
+              4,
+              1
+            ]
+          ],
+          "branches": [
+            {
+              "sales": [
+                0,
+                1
+              ],
+              "alarm": 0,
+              "node": {
+                "dispatch": [],
+                "branches": [
+                  {
+                    "sales": [
+                      0,
+                      1
+                    ],
+                    "alarm": 0,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            0,
+                            0
+                          ],
+                          "alarm": 1,
+                          "node": {
+                            "end": true
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

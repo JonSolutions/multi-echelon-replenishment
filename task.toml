@@ -1,0 +1,45 @@
+schema_version = "1.4"
+artifacts = ["/app/planner/engine.py"]
+
+[task]
+name = "afterquery/multi-echelon-replenishment"
+version = "2.0.0"
+description = "Repair multi-echelon stock ledgers and an adaptive expiry-aware shipment experiment with stockout-censored demand, latent shipment loss, budgeted insulation, optional pre-dispatch inspection and whole-horizon risk."
+authors = [{ name = "Yasharth Singh", email = "yasharthsingh1777@gmail.com" }]
+keywords = ["perishable-inventory", "multi-echelon", "stockout-censoring", "nonanticipativity", "finite-scenario-control", "risk-sensitive-optimization", "latent-transit-loss", "insulated-dispatch", "pre-dispatch-inspection"]
+
+[metadata]
+author_name = "Yasharth Singh"
+author_email = "yasharthsingh1777@gmail.com"
+author_organization = "LifeCare Alliance"
+author_profile = "https://www.linkedin.com/in/singhyasharth"
+conflicts_of_interest = "None"
+domain = "mathematical-sciences"
+field = "operations-research"
+subfield = "Inventory systems and discrete-event supply-chain simulation"
+category = "Science"
+subcategory = "Operations Research & Optimization"
+tags = ["perishable-inventory", "multi-echelon", "stockout-censoring", "nonanticipativity", "finite-scenario-control", "risk-sensitive-optimization", "latent-transit-loss", "insulated-dispatch", "pre-dispatch-inspection"]
+expert_time_estimate_hours = 12
+difficulty_explanation = "The reference preserves two long-history inventory ledgers and the original adaptive policy experiment, then solves an optional cold-chain extension with unobservable transport losses and pre-committed shipment insulation. Different latent scenarios can share the complete sales/alarm observation history while carrying different true store inventories. Insulation decisions consume a pathwise budget, change future feasible supply, and compete for scarce warehouse dispatch capacity. Correct policies must optimize an exact whole-horizon weighted-mean-plus-worst loss over a belief state of scenario-indexed physical inventories, not only over common observations. The pre-dispatch scan remains a regression obligation. The batch-assay extension additionally makes warehouse lot identity a persistent information state: same-expiry batches cannot be merged while they remain assayable, the assay choice must be common before the reading, destructive sampling changes the common physical inventory, and dispatch may then condition on a grade that only partitions the latent scenario set. Correct search therefore has to preserve decision-relevant identity across canonicalization, destructive information gathering, nonanticipative scenario grouping, protection budgets and whole-horizon risk rather than optimize a collection of independent scenario paths. The data and disruptions are explicitly synthetic, not empirical validation."
+solution_explanation = "The genuine implementation retains the two original ledgers and the preexisting adaptive experiment as unchanged regression obligations. In the optional insulated-carrier mode it tracks store inventory separately by latent scenario at each observable history, handles unprotected arrival-day losses and expiry, enumerates lot-specific protected and unprotected dispatches within daily and cumulative budgets, and combines child outcomes as nondominated scenario-cost vectors to optimize the exact global risk objective. The optional inspection variant optimizes a preliminary sensor choice before conditional dispatch, retaining physically distinct states that share the same scan result. Tied optima are resolved by canonical policy JSON. A separate authoring-only physical-unit enumeration independently checks tiny cases."
+verification_explanation = "The no-network separate verifier executes only the collected /app/planner/engine.py under an unprivileged account. The original 56 cases remain byte-identical and twelve additional cold-chain cases test latent damage, pathwise protection budgets, physically different inventories inside identical observable histories, expiry/lead eligibility, risk-sensitive allocation and exact canonical policy selection. Three independent sealed experiment auditors replay policies against all retained scenarios and independently recompute costs, feasible actions and reduced rational objectives before checking sealed globally optimal results. Tests produce exact binary reward and CTRF. Twenty optional inspection cases additionally check pathwise scan budgets, pre-dispatch information timing, unknown lot composition and exact global risk. Twelve batch-assay cases then require preservation of same-expiry batch identity, destructive sampling before a grade split, batch-aware dispatch and subsequent nonanticipative sales/alarm branching. The verifier independently replays every batch-aware policy and checks the sealed canonical optimum. Thirty independent physical-unit cold-chain examples are also checked offline but authoring scripts are not imported during grading."
+relevant_experience = "Operations-research expertise in censored-demand inventory learning, partially observed multistage stochastic optimization, nonanticipative policy trees, perishable multi-echelon inventory, exact discrete optimisation, and independent model validation."
+
+[verifier]
+timeout_sec = 1800.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 3600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

@@ -1,0 +1,116 @@
+{
+  "scenario_id": "adaptive_113",
+  "experiment_mode": true,
+  "horizon": 3,
+  "stores": 1,
+  "store_leads": [
+    2
+  ],
+  "warehouse_capacity": 1,
+  "init_wh_lots": [
+    {
+      "expires": 3,
+      "qty": 1
+    },
+    {
+      "expires": 4,
+      "qty": 2
+    },
+    {
+      "expires": 5,
+      "qty": 1
+    }
+  ],
+  "init_store_lots": [
+    [
+      {
+        "expires": 3,
+        "qty": 1
+      }
+    ]
+  ],
+  "init_pipeline": [
+    {
+      "dest": "wh",
+      "arrive": 1,
+      "expires": 4,
+      "qty": 1
+    }
+  ],
+  "history": [
+    {
+      "available": [
+        2
+      ],
+      "sales": [
+        2
+      ],
+      "alarm": 0
+    }
+  ],
+  "scenarios": [
+    {
+      "weight": 4,
+      "past_demand": [
+        [
+          2
+        ]
+      ],
+      "past_alarm": [
+        0
+      ],
+      "demand": [
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "alarm": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "weight": 2,
+      "past_demand": [
+        [
+          2
+        ]
+      ],
+      "past_alarm": [
+        1
+      ],
+      "demand": [
+        [
+          3
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "alarm": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "lost_cost": [
+    4
+  ],
+  "ship_cost": [
+    2
+  ],
+  "holding_cost": 2,
+  "waste_cost": 2,
+  "risk_weight": 1
+}

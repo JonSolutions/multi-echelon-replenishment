@@ -1,0 +1,7 @@
+# Batch-assay calibration note
+
+The easiness probe on the previous release produced two successful low-effort solves. Both successful trajectories reconstructed the experiment solver directly from the public finite-scenario contract, implemented exact policy-tree search, and optimized it enough to fit the runtime budget. This showed that adding more ordinary policy cases would not change the reasoning path.
+
+The calibration extension therefore adds one cross-cutting state invariant instead of independent edge cases: warehouse batch identity remains decision-relevant even when two lots share an expiry, because future destructive assays can distinguish them. The assay decision is made before its grade is observed, sampling removes one unit from the common physical warehouse state, and only the subsequent dispatch may depend on the reading. After dispatch the batch label has no physical effect, so the implementation has to preserve identity exactly as long as it remains information-relevant and may then quotient it away.
+
+Expected shallow partial solutions include (1) reusing expiry-only lot canonicalization, which loses future assay actions; (2) choosing assay actions separately per scenario or grade, which violates nonanticipativity; and (3) preserving batches in the warehouse but forgetting that the sampled unit must disappear before the reading-conditioned shipment decision. All three are rejected by the sealed batch cases while the reference has a direct finite dynamic-programming path.

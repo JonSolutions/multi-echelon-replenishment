@@ -1,0 +1,110 @@
+{
+  "scenario_id": "adaptive_heavy_130",
+  "posterior": {
+    "indices": [
+      0
+    ],
+    "weights": [
+      3
+    ],
+    "denominator": 3
+  },
+  "objective": [
+    198,
+    1
+  ],
+  "scenario_costs": [
+    66
+  ],
+  "policy": {
+    "dispatch": [
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        2,
+        6,
+        1
+      ]
+    ],
+    "branches": [
+      {
+        "sales": [
+          2,
+          0,
+          0
+        ],
+        "alarm": 0,
+        "node": {
+          "dispatch": [
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "branches": [
+            {
+              "sales": [
+                0,
+                2,
+                1
+              ],
+              "alarm": 0,
+              "node": {
+                "dispatch": [
+                  [
+                    0,
+                    5,
+                    1
+                  ]
+                ],
+                "branches": [
+                  {
+                    "sales": [
+                      0,
+                      0,
+                      1
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            0,
+                            0,
+                            0
+                          ],
+                          "alarm": 1,
+                          "node": {
+                            "dispatch": [],
+                            "branches": [
+                              {
+                                "sales": [
+                                  1,
+                                  0,
+                                  0
+                                ],
+                                "alarm": 1,
+                                "node": {
+                                  "end": true
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "adaptive_113",
+  "posterior": {
+    "indices": [
+      0
+    ],
+    "weights": [
+      4
+    ],
+    "denominator": 4
+  },
+  "objective": [
+    64,
+    1
+  ],
+  "scenario_costs": [
+    32
+  ],
+  "policy": {
+    "dispatch": [
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "branches": [
+      {
+        "sales": [
+          1
+        ],
+        "alarm": 1,
+        "node": {
+          "dispatch": [
+            [
+              0,
+              4,
+              1
+            ]
+          ],
+          "branches": [
+            {
+              "sales": [
+                0
+              ],
+              "alarm": 0,
+              "node": {
+                "dispatch": [
+                  [
+                    0,
+                    5,
+                    1
+                  ]
+                ],
+                "branches": [
+                  {
+                    "sales": [
+                      0
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "end": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

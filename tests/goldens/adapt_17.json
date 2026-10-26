@@ -1,0 +1,232 @@
+{
+  "scenario_id": "adaptive_heavy_110",
+  "posterior": {
+    "indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "weights": [
+      3,
+      4,
+      1,
+      4
+    ],
+    "denominator": 12
+  },
+  "objective": [
+    799,
+    12
+  ],
+  "scenario_costs": [
+    90,
+    57,
+    81,
+    55
+  ],
+  "policy": {
+    "dispatch": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        6,
+        1
+      ]
+    ],
+    "branches": [
+      {
+        "sales": [
+          0,
+          0,
+          0
+        ],
+        "alarm": 0,
+        "node": {
+          "dispatch": [
+            [
+              1,
+              6,
+              1
+            ]
+          ],
+          "branches": [
+            {
+              "sales": [
+                0,
+                0,
+                0
+              ],
+              "alarm": 1,
+              "node": {
+                "dispatch": [],
+                "branches": [
+                  {
+                    "sales": [
+                      0,
+                      2,
+                      0
+                    ],
+                    "alarm": 0,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            0,
+                            0,
+                            0
+                          ],
+                          "alarm": 1,
+                          "node": {
+                            "dispatch": [],
+                            "branches": [
+                              {
+                                "sales": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "alarm": 0,
+                                "node": {
+                                  "end": true
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "sales": [
+          0,
+          1,
+          0
+        ],
+        "alarm": 0,
+        "node": {
+          "dispatch": [
+            [
+              1,
+              6,
+              1
+            ]
+          ],
+          "branches": [
+            {
+              "sales": [
+                2,
+                1,
+                0
+              ],
+              "alarm": 0,
+              "node": {
+                "dispatch": [],
+                "branches": [
+                  {
+                    "sales": [
+                      0,
+                      1,
+                      0
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            0,
+                            0,
+                            0
+                          ],
+                          "alarm": 0,
+                          "node": {
+                            "dispatch": [],
+                            "branches": [
+                              {
+                                "sales": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "alarm": 1,
+                                "node": {
+                                  "end": true
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "sales": [
+                2,
+                1,
+                0
+              ],
+              "alarm": 1,
+              "node": {
+                "dispatch": [],
+                "branches": [
+                  {
+                    "sales": [
+                      0,
+                      1,
+                      0
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            0,
+                            0,
+                            0
+                          ],
+                          "alarm": 0,
+                          "node": {
+                            "dispatch": [],
+                            "branches": [
+                              {
+                                "sales": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "alarm": 0,
+                                "node": {
+                                  "end": true
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

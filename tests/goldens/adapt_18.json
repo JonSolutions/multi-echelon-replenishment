@@ -1,0 +1,109 @@
+{
+  "scenario_id": "adaptive_heavy_129",
+  "posterior": {
+    "indices": [
+      0
+    ],
+    "weights": [
+      1
+    ],
+    "denominator": 1
+  },
+  "objective": [
+    115,
+    1
+  ],
+  "scenario_costs": [
+    115
+  ],
+  "policy": {
+    "dispatch": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        1
+      ]
+    ],
+    "branches": [
+      {
+        "sales": [
+          0,
+          1,
+          0
+        ],
+        "alarm": 1,
+        "node": {
+          "dispatch": [
+            [
+              1,
+              6,
+              1
+            ]
+          ],
+          "branches": [
+            {
+              "sales": [
+                0,
+                1,
+                2
+              ],
+              "alarm": 0,
+              "node": {
+                "dispatch": [],
+                "branches": [
+                  {
+                    "sales": [
+                      1,
+                      0,
+                      0
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            0,
+                            1,
+                            0
+                          ],
+                          "alarm": 1,
+                          "node": {
+                            "dispatch": [],
+                            "branches": [
+                              {
+                                "sales": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "alarm": 0,
+                                "node": {
+                                  "end": true
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

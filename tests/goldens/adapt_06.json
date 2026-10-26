@@ -1,0 +1,131 @@
+{
+  "scenario_id": "adaptive_106",
+  "posterior": {
+    "indices": [
+      0,
+      1
+    ],
+    "weights": [
+      3,
+      2
+    ],
+    "denominator": 5
+  },
+  "objective": [
+    1522,
+    5
+  ],
+  "scenario_costs": [
+    81,
+    32
+  ],
+  "policy": {
+    "dispatch": [],
+    "branches": [
+      {
+        "sales": [
+          0,
+          0
+        ],
+        "alarm": 1,
+        "node": {
+          "dispatch": [],
+          "branches": [
+            {
+              "sales": [
+                0,
+                0
+              ],
+              "alarm": 1,
+              "node": {
+                "dispatch": [
+                  [
+                    0,
+                    5,
+                    1
+                  ]
+                ],
+                "branches": [
+                  {
+                    "sales": [
+                      0,
+                      0
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            2,
+                            0
+                          ],
+                          "alarm": 1,
+                          "node": {
+                            "end": true
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "sales": [
+          1,
+          0
+        ],
+        "alarm": 1,
+        "node": {
+          "dispatch": [
+            [
+              0,
+              5,
+              1
+            ]
+          ],
+          "branches": [
+            {
+              "sales": [
+                0,
+                0
+              ],
+              "alarm": 1,
+              "node": {
+                "dispatch": [],
+                "branches": [
+                  {
+                    "sales": [
+                      1,
+                      0
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            0,
+                            0
+                          ],
+                          "alarm": 0,
+                          "node": {
+                            "end": true
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

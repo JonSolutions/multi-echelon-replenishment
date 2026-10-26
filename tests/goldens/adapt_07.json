@@ -1,0 +1,173 @@
+{
+  "scenario_id": "adaptive_107",
+  "posterior": {
+    "indices": [
+      0,
+      2,
+      3
+    ],
+    "weights": [
+      2,
+      3,
+      4
+    ],
+    "denominator": 9
+  },
+  "objective": [
+    584,
+    9
+  ],
+  "scenario_costs": [
+    18,
+    6,
+    11
+  ],
+  "policy": {
+    "dispatch": [
+      [
+        0,
+        5,
+        1
+      ]
+    ],
+    "branches": [
+      {
+        "sales": [
+          0
+        ],
+        "alarm": 1,
+        "node": {
+          "dispatch": [],
+          "branches": [
+            {
+              "sales": [
+                2
+              ],
+              "alarm": 1,
+              "node": {
+                "dispatch": [],
+                "branches": [
+                  {
+                    "sales": [
+                      1
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            1
+                          ],
+                          "alarm": 1,
+                          "node": {
+                            "end": true
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "sales": [
+          1
+        ],
+        "alarm": 1,
+        "node": {
+          "dispatch": [
+            [
+              0,
+              5,
+              1
+            ],
+            [
+              0,
+              6,
+              1
+            ]
+          ],
+          "branches": [
+            {
+              "sales": [
+                0
+              ],
+              "alarm": 1,
+              "node": {
+                "dispatch": [],
+                "branches": [
+                  {
+                    "sales": [
+                      2
+                    ],
+                    "alarm": 0,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            3
+                          ],
+                          "alarm": 1,
+                          "node": {
+                            "end": true
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "sales": [
+          2
+        ],
+        "alarm": 1,
+        "node": {
+          "dispatch": [],
+          "branches": [
+            {
+              "sales": [
+                0
+              ],
+              "alarm": 0,
+              "node": {
+                "dispatch": [],
+                "branches": [
+                  {
+                    "sales": [
+                      0
+                    ],
+                    "alarm": 0,
+                    "node": {
+                      "dispatch": [],
+                      "branches": [
+                        {
+                          "sales": [
+                            2
+                          ],
+                          "alarm": 0,
+                          "node": {
+                            "end": true
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

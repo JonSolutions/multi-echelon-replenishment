@@ -1,0 +1,136 @@
+{
+  "objective": [
+    562,
+    5
+  ],
+  "policy": {
+    "readings": [
+      {
+        "branches": [
+          {
+            "alarm": 0,
+            "node": {
+              "readings": [
+                {
+                  "branches": [
+                    {
+                      "alarm": 0,
+                      "node": {
+                        "readings": [
+                          {
+                            "branches": [
+                              {
+                                "alarm": 1,
+                                "node": {
+                                  "end": true
+                                },
+                                "sales": [
+                                  0
+                                ]
+                              }
+                            ],
+                            "dispatch": [],
+                            "protect": [],
+                            "stock": null
+                          }
+                        ],
+                        "scan": -1
+                      },
+                      "sales": [
+                        1
+                      ]
+                    }
+                  ],
+                  "dispatch": [],
+                  "protect": [],
+                  "stock": null
+                }
+              ],
+              "scan": -1
+            },
+            "sales": [
+              1
+            ]
+          },
+          {
+            "alarm": 1,
+            "node": {
+              "readings": [
+                {
+                  "branches": [
+                    {
+                      "alarm": 1,
+                      "node": {
+                        "readings": [
+                          {
+                            "branches": [
+                              {
+                                "alarm": 0,
+                                "node": {
+                                  "end": true
+                                },
+                                "sales": [
+                                  0
+                                ]
+                              },
+                              {
+                                "alarm": 1,
+                                "node": {
+                                  "end": true
+                                },
+                                "sales": [
+                                  0
+                                ]
+                              }
+                            ],
+                            "dispatch": [],
+                            "protect": [],
+                            "stock": null
+                          }
+                        ],
+                        "scan": -1
+                      },
+                      "sales": [
+                        0
+                      ]
+                    }
+                  ],
+                  "dispatch": [],
+                  "protect": [],
+                  "stock": null
+                }
+              ],
+              "scan": -1
+            },
+            "sales": [
+              2
+            ]
+          }
+        ],
+        "dispatch": [],
+        "protect": [],
+        "stock": null
+      }
+    ],
+    "scan": -1
+  },
+  "posterior": {
+    "denominator": 5,
+    "indices": [
+      0,
+      1,
+      2
+    ],
+    "weights": [
+      2,
+      1,
+      2
+    ]
+  },
+  "scenario_costs": [
+    7,
+    31,
+    26
+  ],
+  "scenario_id": "inspect_14"
+}

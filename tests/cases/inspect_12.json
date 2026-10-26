@@ -1,0 +1,153 @@
+{
+  "cold_chain_mode": true,
+  "experiment_mode": true,
+  "history": [],
+  "holding_cost": 2,
+  "horizon": 2,
+  "init_pipeline": [
+    {
+      "arrive": 0,
+      "dest": 0,
+      "expires": 4,
+      "qty": 1
+    },
+    {
+      "arrive": 0,
+      "dest": 1,
+      "expires": 4,
+      "qty": 2
+    }
+  ],
+  "init_store_lots": [
+    [
+      {
+        "expires": 3,
+        "qty": 1
+      }
+    ],
+    [
+      {
+        "expires": 3,
+        "qty": 0
+      }
+    ]
+  ],
+  "init_wh_lots": [
+    {
+      "expires": 5,
+      "qty": 2
+    }
+  ],
+  "inspection_mode": true,
+  "lost_cost": [
+    5,
+    3
+  ],
+  "protection_budget": 0,
+  "protection_capacity": 0,
+  "protection_cost": 1,
+  "risk_weight": 0,
+  "scan_budget": 0,
+  "scan_cost": 2,
+  "scenario_id": "inspect_12",
+  "scenarios": [
+    {
+      "alarm": [
+        1,
+        1
+      ],
+      "arrival_loss": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "demand": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "past_alarm": [],
+      "past_demand": [],
+      "weight": 1
+    },
+    {
+      "alarm": [
+        1,
+        0
+      ],
+      "arrival_loss": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "demand": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "past_alarm": [],
+      "past_demand": [],
+      "weight": 3
+    },
+    {
+      "alarm": [
+        0,
+        0
+      ],
+      "arrival_loss": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "demand": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "past_alarm": [],
+      "past_demand": [],
+      "weight": 3
+    }
+  ],
+  "ship_cost": [
+    2,
+    1
+  ],
+  "store_leads": [
+    1,
+    1
+  ],
+  "stores": 2,
+  "warehouse_capacity": 1,
+  "waste_cost": 1
+}

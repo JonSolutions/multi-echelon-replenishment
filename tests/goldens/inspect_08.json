@@ -1,0 +1,114 @@
+{
+  "objective": [
+    95,
+    1
+  ],
+  "policy": {
+    "readings": [
+      {
+        "branches": [
+          {
+            "alarm": 0,
+            "node": {
+              "readings": [
+                {
+                  "branches": [
+                    {
+                      "alarm": 0,
+                      "node": {
+                        "end": true
+                      },
+                      "sales": [
+                        1,
+                        0
+                      ]
+                    }
+                  ],
+                  "dispatch": [],
+                  "protect": [],
+                  "stock": null
+                }
+              ],
+              "scan": -1
+            },
+            "sales": [
+              0,
+              0
+            ]
+          },
+          {
+            "alarm": 0,
+            "node": {
+              "readings": [
+                {
+                  "branches": [
+                    {
+                      "alarm": 0,
+                      "node": {
+                        "end": true
+                      },
+                      "sales": [
+                        2,
+                        0
+                      ]
+                    }
+                  ],
+                  "dispatch": [],
+                  "protect": [],
+                  "stock": null
+                }
+              ],
+              "scan": -1
+            },
+            "sales": [
+              0,
+              1
+            ]
+          }
+        ],
+        "dispatch": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "protect": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "stock": null
+      }
+    ],
+    "scan": -1
+  },
+  "posterior": {
+    "denominator": 2,
+    "indices": [
+      0,
+      1
+    ],
+    "weights": [
+      1,
+      1
+    ]
+  },
+  "scenario_costs": [
+    22,
+    24
+  ],
+  "scenario_id": "inspect_08"
+}

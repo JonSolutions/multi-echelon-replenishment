@@ -1,0 +1,119 @@
+{
+  "scenario_id": "adaptive_111",
+  "posterior": {
+    "indices": [
+      0,
+      3
+    ],
+    "weights": [
+      4,
+      4
+    ],
+    "denominator": 8
+  },
+  "objective": [
+    65,
+    2
+  ],
+  "scenario_costs": [
+    8,
+    19
+  ],
+  "policy": {
+    "dispatch": [
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "branches": [
+      {
+        "sales": [
+          1
+        ],
+        "alarm": 0,
+        "node": {
+          "dispatch": [
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "branches": [
+            {
+              "sales": [
+                3
+              ],
+              "alarm": 1,
+              "node": {
+                "dispatch": [
+                  [
+                    0,
+                    6,
+                    1
+                  ]
+                ],
+                "branches": [
+                  {
+                    "sales": [
+                      1
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "end": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "sales": [
+          2
+        ],
+        "alarm": 0,
+        "node": {
+          "dispatch": [
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "branches": [
+            {
+              "sales": [
+                0
+              ],
+              "alarm": 0,
+              "node": {
+                "dispatch": [
+                  [
+                    0,
+                    6,
+                    1
+                  ]
+                ],
+                "branches": [
+                  {
+                    "sales": [
+                      1
+                    ],
+                    "alarm": 1,
+                    "node": {
+                      "end": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

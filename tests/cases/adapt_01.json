@@ -1,0 +1,158 @@
+{
+  "scenario_id": "adaptive_101",
+  "experiment_mode": true,
+  "horizon": 3,
+  "stores": 2,
+  "store_leads": [
+    2,
+    1
+  ],
+  "warehouse_capacity": 2,
+  "init_wh_lots": [
+    {
+      "expires": 6,
+      "qty": 1
+    }
+  ],
+  "init_store_lots": [
+    [
+      {
+        "expires": 3,
+        "qty": 1
+      }
+    ],
+    [
+      {
+        "expires": 2,
+        "qty": 1
+      }
+    ]
+  ],
+  "init_pipeline": [
+    {
+      "dest": 0,
+      "arrive": 1,
+      "expires": 2,
+      "qty": 1
+    }
+  ],
+  "history": [
+    {
+      "available": [
+        0,
+        2
+      ],
+      "sales": [
+        0,
+        1
+      ],
+      "alarm": 0
+    }
+  ],
+  "scenarios": [
+    {
+      "weight": 1,
+      "past_demand": [
+        [
+          4,
+          1
+        ]
+      ],
+      "past_alarm": [
+        0
+      ],
+      "demand": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "alarm": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "weight": 3,
+      "past_demand": [
+        [
+          4,
+          1
+        ]
+      ],
+      "past_alarm": [
+        0
+      ],
+      "demand": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "alarm": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "weight": 4,
+      "past_demand": [
+        [
+          4,
+          1
+        ]
+      ],
+      "past_alarm": [
+        0
+      ],
+      "demand": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "alarm": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "lost_cost": [
+    9,
+    9
+  ],
+  "ship_cost": [
+    1,
+    2
+  ],
+  "holding_cost": 2,
+  "waste_cost": 3,
+  "risk_weight": 1
+}

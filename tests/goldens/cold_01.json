@@ -1,0 +1,73 @@
+{
+  "scenario_id": "cold_01",
+  "posterior": {
+    "indices": [
+      0,
+      1
+    ],
+    "weights": [
+      4,
+      2
+    ],
+    "denominator": 6
+  },
+  "objective": [
+    1255,
+    3
+  ],
+  "scenario_costs": [
+    29,
+    63
+  ],
+  "policy": {
+    "dispatch": [
+      [
+        0,
+        4,
+        2
+      ]
+    ],
+    "protect": [],
+    "branches": [
+      {
+        "sales": [
+          0,
+          0
+        ],
+        "alarm": 0,
+        "node": {
+          "dispatch": [
+            [
+              0,
+              4,
+              1
+            ]
+          ],
+          "protect": [],
+          "branches": [
+            {
+              "sales": [
+                1,
+                0
+              ],
+              "alarm": 0,
+              "node": {
+                "end": true
+              }
+            },
+            {
+              "sales": [
+                3,
+                0
+              ],
+              "alarm": 0,
+              "node": {
+                "end": true
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

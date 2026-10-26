@@ -1,0 +1,108 @@
+{
+  "cold_chain_mode": true,
+  "experiment_mode": true,
+  "history": [],
+  "holding_cost": 0,
+  "horizon": 2,
+  "init_pipeline": [
+    {
+      "arrive": 0,
+      "dest": 0,
+      "expires": 4,
+      "qty": 2
+    }
+  ],
+  "init_store_lots": [
+    [],
+    []
+  ],
+  "init_wh_lots": [
+    {
+      "expires": 4,
+      "qty": 1
+    }
+  ],
+  "inspection_mode": true,
+  "lost_cost": [
+    10,
+    6
+  ],
+  "protection_budget": 0,
+  "protection_capacity": 0,
+  "protection_cost": 0,
+  "risk_weight": 2,
+  "scan_budget": 1,
+  "scan_cost": 10,
+  "scenario_id": "inspect_02",
+  "scenarios": [
+    {
+      "alarm": [
+        0,
+        0
+      ],
+      "arrival_loss": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "demand": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "past_alarm": [],
+      "past_demand": [],
+      "weight": 2
+    },
+    {
+      "alarm": [
+        0,
+        0
+      ],
+      "arrival_loss": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "demand": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "past_alarm": [],
+      "past_demand": [],
+      "weight": 3
+    }
+  ],
+  "ship_cost": [
+    0,
+    0
+  ],
+  "store_leads": [
+    1,
+    1
+  ],
+  "stores": 2,
+  "warehouse_capacity": 1,
+  "waste_cost": 0
+}

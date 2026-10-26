@@ -1,0 +1,167 @@
+{
+  "scenario_id": "cold_00",
+  "experiment_mode": true,
+  "cold_chain_mode": true,
+  "horizon": 3,
+  "stores": 1,
+  "store_leads": [
+    1
+  ],
+  "warehouse_capacity": 1,
+  "protection_budget": 1,
+  "protection_capacity": 1,
+  "protection_cost": 1,
+  "init_wh_lots": [
+    {
+      "expires": 5,
+      "qty": 3
+    }
+  ],
+  "init_store_lots": [
+    []
+  ],
+  "init_pipeline": [
+    {
+      "dest": 0,
+      "arrive": 1,
+      "expires": 5,
+      "qty": 1
+    }
+  ],
+  "history": [
+    {
+      "available": [
+        0
+      ],
+      "sales": [
+        0
+      ],
+      "alarm": 0
+    }
+  ],
+  "scenarios": [
+    {
+      "weight": 1,
+      "past_demand": [
+        [
+          1
+        ]
+      ],
+      "past_alarm": [
+        0
+      ],
+      "demand": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "alarm": [
+        0,
+        0,
+        0
+      ],
+      "arrival_loss": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "weight": 1,
+      "past_demand": [
+        [
+          2
+        ]
+      ],
+      "past_alarm": [
+        0
+      ],
+      "demand": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "alarm": [
+        0,
+        0,
+        0
+      ],
+      "arrival_loss": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "weight": 1,
+      "past_demand": [
+        [
+          3
+        ]
+      ],
+      "past_alarm": [
+        0
+      ],
+      "demand": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "alarm": [
+        0,
+        0,
+        0
+      ],
+      "arrival_loss": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ]
+    }
+  ],
+  "lost_cost": [
+    6
+  ],
+  "ship_cost": [
+    0
+  ],
+  "holding_cost": 0,
+  "waste_cost": 1,
+  "risk_weight": 1
+}

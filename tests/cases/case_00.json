@@ -1,0 +1,1 @@
+{"scenario_id":"s00","stores":2,"horizon":12,"supplier_lead":5,"store_leads":[3,1],"S_wh":8,"S_store":[37,9],"review_period":[1,1],"warehouse_capacity":3,"supplier_capacity":5,"init_wh_onhand":26,"init_store_onhand":[22,1],"demand":[[8,9],[3,2],[13,8],[8,14],[1,8],[10,13],[3,6],[2,4],[4,4],[1,6],[10,5],[14,13]],"init_pipeline":[],"init_supplier_queue":[]}
